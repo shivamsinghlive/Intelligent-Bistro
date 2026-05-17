@@ -1,0 +1,15 @@
+{
+  "name": "api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "lint": "node --check src/server.js && node --check src/intelligence.js && node --check src/menu.js && node --check src/cart.js && node --check src/agents/prompt.js && node --check src/agents/registry.js && node --check src/agents/providers/rule-based.js && node --check src/agents/providers/openai-compatible.js && node --check src/agents/providers/anthropic.js && node --check src/agents/providers/gemini.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0"
+  }
+}
